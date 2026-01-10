@@ -14,7 +14,7 @@ if TYPE_CHECKING:
 PRODUCT_URLS_IDENTIFIER = "product-tr-try"
 
 
-class Item(TypedDict):
+class MyItem(TypedDict):
   """Item to store a product URL."""
 
   product: str
@@ -43,7 +43,7 @@ class MySpider(XMLFeedSpider):
     response.selector.remove_namespaces()
     urls = response.xpath("//url/loc/text()")
     for url in urls:
-      yield Item(product=url.get(), source=response.url)
+      yield MyItem(product=url.get(), source=response.url)
 
 
 if __name__ == "__main__":
