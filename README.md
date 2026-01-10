@@ -6,14 +6,12 @@ A collection of spiders which use different technologies and approaches to scrap
 - [Async spider based on AioHttp](AioHttpSpider/)
 - [Async spider based on HTTPX](AsyncHttpxSpider/)
 - [Async sitemap spider based on HTTPX](AsyncHttpxSitemapSpider/)
-
-
-
-
+- [Basic single-file Scrapy spider](ScrapySingleFileSpider/)
 
 
 
 ## Notes
+
 
 
 ## References
