@@ -1,8 +1,11 @@
 ## About
-A collection of spiders which use different technologies and approaches to scrape data from web resources
+A collection of web spiders based on different technologies approaches and use cases for scraping data from the web resources.
 
 
 ## Navigation
+
+**Note**: it's recommended to use implementations of the spiders as examples or boilerplate code to build your own spiders, rather than using them as-is for production scraping tasks.
+
 - [Async spider based on AioHttp](AioHttpSpider/)
 - [Async spider based on HTTPX](AsyncHttpxSpider/)
 - [Async sitemap spider based on HTTPX](AsyncHttpxSitemapSpider/)
@@ -12,10 +15,14 @@ A collection of spiders which use different technologies and approaches to scrap
 
 
 
-
 ## Notes
+- 
 
 
 
 ## References
- - [AioHttp Documentation](https://docs.aiohttp.org/en/stable/index.html)
+- Docs:
+  - [AioHttp](https://docs.aiohttp.org/en/stable/index.html)
+  - [HTTPX](https://www.python-httpx.org/)
+  - [Scrapy](https://docs.scrapy.org/en/latest/)
+
