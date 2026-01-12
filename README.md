@@ -12,6 +12,7 @@ A collection of web spiders based on different technologies approaches and use c
 - [Basic single-file Scrapy spider](ScrapySingleFileSpider/)
 - [Scrapy spider to extract URLs from XML sitemap](ScrapyXMLSitemapSpider/)
 - [Scrapy spider to extract URLs from compressedXML sitemap](ScrapyCompressedXMLSitemapSpider/)
+- [Botasaurus basic demo spider](BotasaurusDemoSpider/)
 
 
 
@@ -25,4 +26,4 @@ A collection of web spiders based on different technologies approaches and use c
   - [AioHttp](https://docs.aiohttp.org/en/stable/index.html)
   - [HTTPX](https://www.python-httpx.org/)
   - [Scrapy](https://docs.scrapy.org/en/latest/)
-
+  - [Botasaurus](https://www.omkar.cloud/botasaurus/docs/getting-started)
