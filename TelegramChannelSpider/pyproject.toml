@@ -1,0 +1,13 @@
+[project]
+name = "venv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "serhiiur", email = "serhiiur@duck.com" }
+]
+requires-python = ">=3.12, <3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.29.0",
+]
