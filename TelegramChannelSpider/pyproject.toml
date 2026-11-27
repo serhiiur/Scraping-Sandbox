@@ -8,6 +8,5 @@ authors = [
 ]
 requires-python = ">=3.12, <3.13"
 dependencies = [
-    "beautifulsoup4>=4.15.0",
-    "httpx>=0.29.0",
+    "scrapy>=2.20.0",
 ]
