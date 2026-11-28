@@ -1,7 +1,7 @@
 [project]
 name = "venv"
 version = "0.1.0"
-description = "Add your description here"
+description = "Spider to scrape posts of a Telegram channel."
 readme = "README.md"
 authors = [
     { name = "serhiiur", email = "serhiiur@duck.com" }
